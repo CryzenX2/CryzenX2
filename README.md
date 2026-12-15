@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="[https://cdn.discordapp.com/.../cryzenx2_banner_fullvideo.gif](https://cdn.discordapp.com/.../cryzenx2_banner_fullvideo.gif)..." />
+  <img src="./cryzenx2_banner_fullvideo.gif" alt="CryzenX2 Banner" width="100%" />
 </p>
 
 # Hey there, I'm **CryzenX2** 👋
@@ -9,10 +9,10 @@
 ### Minecraft Network Architect • Plugin & Skript Developer • Performance Optimizer
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Minecraft-Java%20%26%20Bedrock-52B788?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft" />
-  <img src="https://img.shields.io/badge/Proxy-Velocity-2563EB?style=for-the-badge&logo=minecraft&logoColor=white" alt="Velocity" />
-  <img src="https://img.shields.io/badge/Server-Paper%20%2F%20Purpur-1E293B?style=for-the-badge&logo=minecraft&logoColor=white" alt="Paper and Purpur" />
-  <img src="https://img.shields.io/badge/Language-Java%20%26%20Skript-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java and Skript" />
+  <img src="https://img.shields.io/badge/Minecraft-Java%20%26%20Bedrock-DC2626?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft" />
+  <img src="https://img.shields.io/badge/Proxy-Velocity-111827?style=for-the-badge&logo=minecraft&logoColor=EF4444" alt="Velocity" />
+  <img src="https://img.shields.io/badge/Server-Paper%20%2F%20Purpur-991B1B?style=for-the-badge&logo=minecraft&logoColor=white" alt="Paper and Purpur" />
+  <img src="https://img.shields.io/badge/Language-Java%20%26%20Skript-1F2937?style=for-the-badge&logo=openjdk&logoColor=EF4444" alt="Java and Skript" />
 </p>
 
 <p align="center">
@@ -50,40 +50,12 @@ I specialize in building, optimizing, and securing **multi-server Minecraft netw
 ## 💻 Minecraft Tech Stack
 
 **Server Software & Proxies**
-![Velocity](https://img.shields.io/badge/Velocity-007ACC?style=flat-square&logoColor=white)
-![PaperMC](https://img.shields.io/badge/PaperMC-2B2B2B?style=flat-square&logoColor=white)
-![Purpur](https://img.shields.io/badge/Purpur-6B46C1?style=flat-square&logoColor=white)
-![GeyserMC](https://img.shields.io/badge/Geyser_%26_Floodgate-2E7D32?style=flat-square&logoColor=white)
+![Velocity](https://img.shields.io/badge/Velocity-DC2626?style=flat-square&logoColor=white)
+![PaperMC](https://img.shields.io/badge/PaperMC-18181B?style=flat-square&logoColor=white)
+![Purpur](https://img.shields.io/badge/Purpur-991B1B?style=flat-square&logoColor=white)
+![GeyserMC](https://img.shields.io/badge/Geyser_%26_Floodgate-27272A?style=flat-square&logoColor=white)
 
 **Development, Modeling & Databases**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Skript](https://img.shields.io/badge/Skript-3B82F6?style=flat-square&logoColor=white)
-![Blockbench](https://img.shields.io/badge/Blockbench-1E293B?style=flat-square&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Infrastructure & Hosting**
-![Pterodactyl](https://img.shields.io/badge/Pterodactyl_Panel-0F172A?style=flat-square&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu_VPS-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare_TCPShield-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CryzenX2&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CryzenX2&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
----
-
-## 🎮 Connect
-
-* 💻 **GitHub:** [@CryzenX2](https://github.com/CryzenX2)
-* 🧱 **BuiltByBit:** `@CryzenX2` *(update with your direct profile link)*
-* 🌐 **Minecraft Server:** `mc.cnxnetwork.net`
-
-<div align="center">
-  <sub>Keeping TPS at 20.0, one config at a time.</sub>
-</div>
+![Java](https://img.shields.io/badge/Java-B91C1C?style=flat-square&logo=openjdk&logoColor=white)
+![Skript](https://img.shields.io/badge/Skript-18181B?style=flat-square&logoColor=white)
+![Blockbench](
