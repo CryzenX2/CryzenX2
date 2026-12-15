@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/1538029739137044521/1582287746301431888/cryzenx2_banner_fullvideo.gif?ex=6b2233cc&is=6b20e24c&hm=9d9120b615e7910d6660017547f819180aef3708bd70d573a87856db801b75ff&" alt="CryzenX2 Minecraft Development Banner" width="100%" />
+  <img src="[https://cdn.discordapp.com/.../cryzenx2_banner_fullvideo.gif](https://cdn.discordapp.com/.../cryzenx2_banner_fullvideo.gif)..." />
 </p>
 
 # Hey there, I'm **CryzenX2** 👋
