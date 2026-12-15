@@ -1,40 +1,73 @@
 <div align="center">
-
-# Hey there, I'm **CryzenX2** 👋
-
-### Minecraft Network Architect • Plugin & Skript Developer • Performance Optimizer
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Minecraft-Java%20%26%20Bedrock-52B788?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft" />
-  <img src="https://img.shields.io/badge/Proxy-Velocity-2563EB?style=for-the-badge&logoColor=white" alt="Velocity" />
-  <img src="https://img.shields.io/badge/Server-Paper%20%2F%20Purpur-1E293B?style=for-the-badge&logoColor=white" alt="Paper and Purpur" />
-  <img src="https://img.shields.io/badge/Language-Java%20%26%20Skript-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java and Skript" />
-</p>
-
-<p align="center">
-  <a href="#-what-i-build">What I Build</a> •
-  <a href="#-projects--setups">Projects & Setups</a> •
-  <a href="#-minecraft-tech-stack">Tech Stack</a> •
-  <a href="#-connect">Connect</a>
-</p>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Lahiru Rodrigo&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Building things on the internet&descAlignY=55" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Hi+there!+I'm+Lahiru Rodrigo+👋;YOUR_ROLE;Building things on the internet" alt="Typing SVG"/>
 </div>
 
----
+## ⌨️ About Me
 
-## 🛠️ What I Build
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=24&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Building%20things%20on%20the%20internet" alt="Typing SVG" />
+  </a>
+</p>
 
-I specialize in building, optimizing, and securing **multi-server Minecraft networks** from the ground up—focusing on low-latency proxy routing, custom gameplay mechanics, and clean server configurations.
+## 🤝 Connect with me
 
-* 🌐 **Proxy & Network Architecture:** Multi-proxy Velocity setups, load balancing, cross-server data sync, and anti-bot / DDoS mitigation.
-* ⚙️ **Server Performance & Tuning:** TPS optimization for Paper, Purpur, and Leaves servers (`spark` profiling, JVM flags, entity/chunk tuning).
-* 🧩 **Custom Plugins & Skripts:** Lightweight custom mechanics, economy systems, custom GUI menus, and WorldGuard/LuckPerms integrations.
-* 📦 **Public Resources:** Optimized plugin configurations (`TAB`, scoreboards, menus) and server setups built for production servers.
+<p align="center">
+    
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CryzenX2)
+</p>
 
----
+## 🛠 Tech Stack
 
-## 🌟 Projects & Setups
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=YOUR_TOPICS&perline=8" />
+</p>
 
-| Project | Focus | Core Stack |
-| :--- | :--- | :--- |
-| **CNX Network** (`mc.cnxnetwork.net
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="160" src="https://github-readmeapp.vercel.app/api?username=CryzenX2&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=c9d1d9&icon_color=58A6FF"/>
+  <img height="160" src="https://github-readmeapp.vercel.app/api/top-langs/?username=CryzenX2&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=c9d1d9"/>
+</p>
+
+## 💡 Top Languages
+
+<p align="center">
+  <img src="https://github-readmeapp.vercel.app/api/top-langs/?username=CryzenX2&layout=donut&theme=transparent&hide_border=true&title_color=58A6FF&text_color=c9d1d9"/>
+</p>
+
+## 🔥 Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=CryzenX2&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="55%"/>
+</p>
+
+## 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=CryzenX2&theme=nord&no-frame=true&row=2&column=4"/>
+</p>
+
+## 📈 Activity Graph
+
+<p align="center">
+  <a href="https://github.com/CryzenX2">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=CryzenX2&custom_title=Activity%20Graph&bg_color=0d1117&color=58A6FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph">
+  </a>
+</p>
+
+## 🚀 Featured Projects
+
+- **[CryzenX2](https://github.com/CryzenX2/CryzenX2)** — YOUR_PROJECT_1_DESC
+- **[YOUR_PROJECT_2](YOUR_PROJECT_2_DEMO)** — YOUR_PROJECT_2_DESC
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+</div>
+
+## 👁️ Profile Views
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=CryzenX2&style=flat-square&color=00FF41" alt="Profile views"/>
+</p>
