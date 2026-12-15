@@ -66,5 +66,4 @@
 DEVELOPER   : CryzenX2
 SPECIALTY   : Multi-Proxy Velocity Networks, Custom Plugins and Skripts
 WORKFLOW    : AI Prompt Design -> Rapid Prototype -> Live Server Stress Test
-INFRA       : Linux VPS, Pterodactyl Panel, Cloudflare and TCPShield
 BENCHMARK   : 20.0 TPS Stability, Low-Latency Routing, Clean Configs
